@@ -1,3 +1,24 @@
+# Запрет — обновлённая версия
+
+Полностью обновлённая версия проекта «Запрет» с модернизированным интерфейсом, расширенными возможностями персонализации и улучшенной визуальной составляющей.
+
+### ✨ Что нового?
+- 🎨 8 уникальных тем оформления — больше возможностей для персонализации интерфейса.
+- ⚡ Плавные анимации — улучшенные переходы и более приятная визуальная динамика.
+- 🖥️ Модернизированный интерфейс — обновлённый дизайн и улучшенная структура элементов.
+- 🔧 Общие улучшения — доработки интерфейса и пользовательского взаимодействия.
+- 🚀 Обновлённый пользовательский опыт** — проект стал визуально современнее и удобнее.
+
+### 🎯 Основная цель обновления
+Сделать «Запрет» более современным, эстетичным и удобным в использовании, уделив особое внимание визуальной составляющей, плавности работы интерфейса и персонализации.
+
+---
+
+Версия: Updated Edition  
+Статус: Разработка продолжается.
+
+
+-----------------------------------------------------------------------------------------------
 # 🚀 Zapret — Новый интерфейс
 
 **Zapret** — проект по созданию обновлённого пользовательского интерфейса для приложения. Основная цель — разработать современный, удобный и визуально приятный интерфейс, сохранив основную концепцию оригинального проекта.
@@ -50,29 +71,3 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------------
 
-# 🚀 Zapret — New Interface
-
-**Zapret** is a project to create an updated user interface for the app. The main goal is to develop a modern, user‑friendly, and visually appealing interface while preserving the core concept of the original project.
-
-## ✨ Project Features
-
-- 🎨 **Modern design** — updated interface layout.
-- 🌊 **Smooth animations** — animated transitions and interaction effects.
-- 👋 **Welcome screen** — a separate startup splash screen.
-- 🌍Support for multiple languages** — the ability to switch the interface language.
-- 👨‍💻 **Information about developers** — a separate section with the project’s authors.
-- 🖥️ **User‑friendly navigation** — a clear structure and layout of elements.
-
-## 🛠️ Development status
-
-<sub>Under development · Early Development</sub>
-
-The project is in the initial stage of development. The functionality and appearance of the interface may change as the project progresses.
-
-## 👨‍💻 Authors
-
-- **Anxiety** — interface development.
-
-## 📌 Plans
-
-- [ ]
